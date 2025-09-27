@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo } from "react";
+import Image from "next/image";
 
 export default function Home() {
   const services = useMemo(
@@ -159,11 +159,25 @@ export default function Home() {
         <section
           className="relative h-[60vh] min-h-[400px] flex items-end justify-center text-center bg-cover bg-center"
           style={{
-            backgroundImage:
-              "url(https://source.unsplash.com/pbUWW-CBoqY/1920x1080)",
+            background: `
+              linear-gradient(135deg, 
+                rgba(59, 130, 246, 0.9) 0%, 
+                rgba(147, 197, 253, 0.8) 25%, 
+                rgba(219, 234, 254, 0.7) 50%, 
+                rgba(96, 165, 250, 0.8) 75%, 
+                rgba(37, 99, 235, 0.9) 100%
+              ),
+              url('https://www.pexels.com/photo/professional-massage-therapist-treating-a-female-patient-s-injured-neck-4506214/')
+            `,
+            backgroundColor: "#3b82f6",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat"
           }}
         >
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-16 text-white">
+          {/* Light overlay for better text readability */}
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/40 to-black/60"></div>
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-16 text-white relative z-10">
             <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-2">
               Dr. Manjit Kumar
             </h1>
@@ -236,15 +250,19 @@ export default function Home() {
                     </ul>
                   </div>
                   <div className="grid grid-cols-2 gap-4">
-                    <img
+                    <Image
                       alt="Physiotherapy session"
                       className="w-full h-32 object-cover rounded-lg"
                       src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                      width={300}
+                      height={128}
                     />
-                    <img
+                    <Image
                       alt="Physiotherapy equipment"
                       className="w-full h-32 object-cover rounded-lg"
                       src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                      width={300}
+                      height={128}
                     />
                   </div>
                 </div>
@@ -401,10 +419,12 @@ export default function Home() {
                     key={index}
                     className="group relative overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800 aspect-square hover:shadow-lg transition-all duration-300"
                   >
-                    <img
+                    <Image
                       src={image.src}
                       alt={image.alt}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      width={400}
+                      height={400}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     <div className="absolute bottom-0 left-0 right-0 p-3 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
@@ -437,16 +457,18 @@ export default function Home() {
                     image:
                       "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80",
                   },
-                ].map((testimonial, idx) => (
+                ].map((testimonial) => (
                   <div
                     key={testimonial.name}
                     className="bg-[#f6f7f8] dark:bg-[#101c22] p-6 rounded-lg border border-slate-200 dark:border-slate-800"
                   >
                     <div className="flex items-center mb-4">
-                      <img
+                      <Image
                         alt={testimonial.name}
                         className="w-12 h-12 rounded-full object-cover mr-4"
                         src={testimonial.image}
+                        width={48}
+                        height={48}
                       />
                       <div>
                         <p className="font-bold text-slate-900 dark:text-white">
@@ -470,7 +492,7 @@ export default function Home() {
                       )}
                     </div>
                     <p className="text-slate-600 dark:text-slate-300">
-                      "{testimonial.text}"
+                      &ldquo;{testimonial.text}&rdquo;
                     </p>
                   </div>
                 ))}

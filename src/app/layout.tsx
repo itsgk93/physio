@@ -72,10 +72,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="">
       <head>
         <link
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=optional"
           rel="stylesheet"
         />
         <style
@@ -89,7 +89,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${lexend.variable} antialiased bg-[#f6f7f8] dark:bg-[#101c22] text-slate-800 dark:text-slate-200`}
+        className={`${lexend.variable} antialiased bg-white text-slate-800`}
       >
         {children}
       </body>
