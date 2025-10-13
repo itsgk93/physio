@@ -11,18 +11,23 @@ const lexend = Lexend({
 export const metadata: Metadata = {
   metadataBase: new URL("https://flexcarephysio.com"),
   title: {
-    default: "Dr. Manjit Kumar - Flexcare Physio Service Kanpur",
-    template: "%s | Dr. Manjit Kumar",
+    default: "FlexCare Physio Service - Dr. Manjit Kumar & Dr. Rashika Malviya | Kanpur",
+    template: "%s | FlexCare Physio Service",
   },
   description:
-    "Dr. Manjit Kumar (PhD. MPT) - Expert Physiotherapist in Kanpur. Specialized in Neurology, Musculoskeletal, Pediatrics. Former Professor at Rama Medical College. Book consultation online.",
+    "Best Physiotherapy Centre in Kanpur - FlexCare Physio Service for healthy life. Expert care by Dr. Manjit Kumar (PhD, MPT - 10+ years experience) & Dr. Rashika Malviya (MPT Orthopaedics - 10+ years). Online physiotherapy consultation available in Kanpur. Book now!",
   keywords: [
+    "best physiotherapy centre in kanpur",
+    "physiotherapy services for healthy life kanpur",
+    "online physiotherapy consultation kanpur",
     "physiotherapist kanpur",
     "physiotherapy kanpur",
     "Dr Manjit Kumar",
+    "Dr Rashika Malviya",
     "Flexcare Physio Service",
     "neurological physiotherapy",
     "musculoskeletal physiotherapy",
+    "orthopaedic physiotherapy",
     "pediatric physiotherapy",
     "sports injury rehabilitation",
     "spine care kanpur",
@@ -34,34 +39,39 @@ export const metadata: Metadata = {
     "chiropractic treatment",
     "dry needling",
     "acupuncture kanpur",
+    "cupping therapy",
+    "manipulation techniques",
     "home physiotherapy service",
     "online physiotherapy consultation",
   ],
-  authors: [{ name: "Dr. Manjit Kumar" }],
+  authors: [
+    { name: "Dr. Manjit Kumar" },
+    { name: "Dr. Rashika Malviya" }
+  ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     url: "https://flexcarephysio.com/",
-    title: "Dr. Manjit Kumar - Flexcare Physio Service Kanpur",
+    title: "Best Physiotherapy Centre in Kanpur - FlexCare Physio Service",
     description:
-      "Dr. Manjit Kumar (PhD. MPT) - Expert Physiotherapist in Kanpur. Specialized in Neurology, Musculoskeletal, Pediatrics. Former Professor at Rama Medical College. Book consultation online.",
-    siteName: "Flexcare Physio Service",
+      "Best Physiotherapy Centre in Kanpur - FlexCare Physio Service for healthy life. Expert care by Dr. Manjit Kumar (10+ years) & Dr. Rashika Malviya (10+ years). Online physiotherapy consultation available in Kanpur.",
+    siteName: "FlexCare Physio Service",
     images: [
       {
         url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Dr. Manjit Kumar - Flexcare Physio Service Kanpur",
+        alt: "FlexCare Physio Service - Dr. Manjit Kumar & Dr. Rashika Malviya | Kanpur",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dr. Manjit Kumar - Flexcare Physio Service Kanpur",
+    title: "Best Physiotherapy Centre in Kanpur - FlexCare Physio Service",
     description:
-      "Dr. Manjit Kumar (PhD. MPT) - Expert Physiotherapist in Kanpur. Specialized in Neurology, Musculoskeletal, Pediatrics. Former Professor at Rama Medical College. Book consultation online.",
+      "Best Physiotherapy Centre in Kanpur - FlexCare Physio Service for healthy life. Expert care by Dr. Manjit Kumar (10+ years) & Dr. Rashika Malviya (10+ years). Online physiotherapy consultation available in Kanpur.",
     images: ["/og.jpg"],
   },
 };
@@ -72,7 +82,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="">
+    <html lang="en" className="" suppressHydrationWarning>
       <head>
         <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=optional"
@@ -90,6 +100,7 @@ export default function RootLayout({
       </head>
       <body
         className={`${lexend.variable} antialiased bg-white text-slate-800`}
+        suppressHydrationWarning
       >
         {children}
       </body>

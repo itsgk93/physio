@@ -7,6 +7,12 @@ export default function Home() {
   const services = useMemo(
     () => [
       {
+        icon: "physical_therapy",
+        title: "Spine Care with Back & Neck Pain Management",
+        description:
+          "Spine care with back and neck pain management (Alignment & Adjustment)",
+      },
+      {
         icon: "sports_kabaddi",
         title: "Sports Injury Management",
         description:
@@ -40,12 +46,23 @@ export default function Home() {
         title: "Geriatric Care",
         description: "Specialized care for elderly patients",
       },
+      {
+        icon: "orthopedics",
+        title: "Orthopedic Surgery",
+        description: "Orthopedic surgery rehabilitation",
+      },
+      {
+        icon: "femur",
+        title: "Joint Replacement Surgery Management",
+        description: "Joint replacement surgery rehabilitation",
+      }
     ],
     []
   );
 
   const conditions = useMemo(
     () => [
+      "Physiorehabilitation after spine & joint replacement (TKR, THR) surgery",
       "Spine Related (Paraplegia, Quadriplegia)",
       "All Body Joints Pain",
       "Brain Related (Stroke, Cerebral Palsy)",
@@ -56,7 +73,8 @@ export default function Home() {
       "Ligament Injury (ACL etc)",
       "Fracture Contracture & Deformity Management",
       "Arthritis and Sprain/Strain Issues",
-      "Dizziness & Vertigo",
+      "Dizziness",
+      "Vertigo",
       "Pelvic Floor Dysfunction",
       "Muscular Dystrophy",
       "Disc Prolapse",
@@ -64,6 +82,7 @@ export default function Home() {
       "Facial Palsy",
       "Weight Loss Therapy",
       "Scoliosis Management",
+      "Pre/Post Childbirth & Gynecological Surgery",
     ],
     []
   );
@@ -108,7 +127,7 @@ export default function Home() {
                 </svg>
               </div>
               <h1 className="text-xl font-bold text-slate-900 dark:text-white">
-                Dr. Manjit Kumar
+                FlexCare Physio Service
               </h1>
             </div>
             <nav className="hidden md:flex items-center space-x-8">
@@ -167,7 +186,7 @@ export default function Home() {
                 rgba(96, 165, 250, 0.8) 75%, 
                 rgba(37, 99, 235, 0.9) 100%
               ),
-              url('https://www.pexels.com/photo/professional-massage-therapist-treating-a-female-patient-s-injured-neck-4506214/')
+              url('https://images.pexels.com/photos/4506214/pexels-photo-4506214.jpeg?auto=compress&cs=tinysrgb&w=1920')
             `,
             backgroundColor: "#3b82f6",
             backgroundSize: "cover",
@@ -178,92 +197,257 @@ export default function Home() {
           {/* Light overlay for better text readability */}
           <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/40 to-black/60"></div>
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-16 text-white relative z-10">
-            <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-2">
-              Dr. Manjit Kumar
+            <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-4">
+              FlexCare Physio Service
             </h1>
-            <p className="text-lg md:text-xl font-light">
-              PhD. MPT - Expert Physiotherapist
+            <p className="text-lg md:text-2xl font-semibold mb-3">
+              Best Physiotherapy Centre in Kanpur
             </p>
-            <p className="text-base md:text-lg font-light mt-2">
-              Flexcare Physio Service, Kanpur
+            <p className="text-base md:text-lg font-light mb-2">
+              FlexCare Physiotherapy Services for Healthy Life in Kanpur
             </p>
+            <p className="text-base md:text-lg font-light">
+              Dr. Manjit Kumar (PhD, MPT) • Dr. Rashika Malviya (MPT Orthopaedics)
+            </p>
+            <p className="text-sm md:text-base font-light mt-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-lg inline-block">
+              ✓ Online Physiotherapy Consultation Available in Kanpur
+            </p>
+          </div>
+        </section>
+
+        {/* Key Highlights Section */}
+        <section className="bg-gradient-to-r from-sky-50 to-blue-50 dark:from-slate-800 dark:to-slate-700 py-8 border-y border-sky-200 dark:border-slate-600">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 text-center">
+              <div className="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
+                <span className="material-symbols-outlined text-sky-600 text-5xl mb-3 block">
+                  verified
+                </span>
+                <h3 className="font-bold text-slate-900 dark:text-white mb-2">
+                  Best Physiotherapy Centre
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300">
+                  Leading physiotherapy services in Kanpur with expert care
+                </p>
+              </div>
+              <div className="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
+                <span className="material-symbols-outlined text-sky-600 text-5xl mb-3 block">
+                  video_call
+                </span>
+                <h3 className="font-bold text-slate-900 dark:text-white mb-2">
+                  Online Consultation
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300">
+                  Online physiotherapy consultation available in Kanpur
+                </p>
+              </div>
+              <div className="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
+                <span className="material-symbols-outlined text-sky-600 text-5xl mb-3 block">
+                  favorite
+                </span>
+                <h3 className="font-bold text-slate-900 dark:text-white mb-2">
+                  Healthy Life Services
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300">
+                  FlexCare physiotherapy services for healthy life in Kanpur
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
           <div className="max-w-6xl mx-auto">
             <section id="about" className="mb-16 scroll-mt-20">
-              <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-6">
-                About Dr. Manjit Kumar
+              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-4 text-center">
+                Our Expert Team
               </h2>
-              <div className="grid lg:grid-cols-2 gap-8 mb-8">
-                <div>
-                  <p className="text-lg text-slate-600 dark:text-slate-300 mb-6">
-                    Dr. Manjit Kumar is a highly qualified and experienced
-                    physiotherapist with a PhD in MPT (Master of Physiotherapy)
-                    specializing in Neurology, Musculoskeletal, and Pediatrics
-                    from the National Institute. He is a Clinician, Academician,
-                    and Researcher with extensive experience in the field.
-                  </p>
-                  <div className="space-y-4">
-                    <div className="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg">
-                      <h3 className="font-bold text-slate-900 dark:text-white mb-2">
-                        Professional Experience
-                      </h3>
-                      <ul className="text-sm text-slate-600 dark:text-slate-300 space-y-1">
-                        <li>• Former Professor at Rama Medical College</li>
-                        <li>
-                          • Former HOD at Globus Hospital for Spine and Joint
-                          Replacement Surgery
-                        </li>
-                        <li>• Ex. IIT Kanpur</li>
-                        <li>
-                          • Instructor and Super Senior Consultant
-                          Physiotherapist
-                        </li>
-                      </ul>
+              <p className="text-center text-slate-600 dark:text-slate-400 mb-12 max-w-2xl mx-auto">
+                Meet our highly qualified physiotherapists dedicated to your recovery and wellness
+              </p>
+              
+              {/* Dr. Manjit Kumar */}
+              <div className="mb-16">
+                <div className="bg-white dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-200 dark:border-slate-700">
+                  <div className="grid md:grid-cols-3 gap-6 p-6 md:p-8">
+                    {/* Profile Image Column */}
+                    <div className="md:col-span-1 flex flex-col items-center">
+                      <div className="relative w-full aspect-[3/4] max-w-xs mb-4">
+                        <Image
+                          alt="Dr. Manjit Kumar - Expert Physiotherapist"
+                          className="w-full h-full object-cover rounded-lg shadow-md"
+                          src="/assets/Manjit.jpg"
+                          width={400}
+                          height={500}
+                          priority
+                        />
+                      </div>
+                      <div className="text-center">
+                        <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-1">
+                          Dr. Manjit Kumar
+                        </h3>
+                        <p className="text-base font-semibold text-sky-600 mb-1">
+                          PhD, MPT
+                        </p>
+                        <p className="text-sm text-slate-600 dark:text-slate-400 mb-1">
+                          Director | Super Senior Consultant
+                        </p>
+                        <p className="text-xs text-emerald-600 dark:text-emerald-400 font-semibold">
+                          10+ Years of Experience
+                        </p>
+                      </div>
                     </div>
-                    <div className="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg">
-                      <h3 className="font-bold text-slate-900 dark:text-white mb-2">
-                        Specializations
-                      </h3>
-                      <ul className="text-sm text-slate-600 dark:text-slate-300 space-y-1">
-                        <li>• Specialist in Kochi Method, Japan</li>
-                        <li>• Chairperson of Osteopathic Summit Delhi</li>
-                        <li>• Neurological Physiotherapy</li>
-                        <li>• Musculoskeletal Physiotherapy</li>
-                        <li>• Pediatric Physiotherapy</li>
-                      </ul>
+
+                    {/* Profile Details Column */}
+                    <div className="md:col-span-2 space-y-4">
+                      <p className="text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Dr. Manjit Kumar is a highly qualified and experienced
+                        physiotherapist with a PhD in MPT (Master of Physiotherapy)
+                        specializing in Neurology, Musculoskeletal, and Pediatrics
+                        from the National Institute. He is a Clinician, Academician,
+                        and Researcher with extensive experience in the field.
+                      </p>
+                      <div className="grid sm:grid-cols-2 gap-4">
+                        <div className="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                          <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                            Professional Experience
+                          </h4>
+                          <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                            <li>• Director of Physiocomfie Clinic</li>
+                            <li>• Director of Align Physiotherapy and Rehabilitation Centre</li>
+                            <li>• Former Professor at Rama Medical College</li>
+                            <li>• Former HOD at Globus Hospital</li>
+                            <li>• Former HOD at Aastha Hospital & Paramedical College</li>
+                            <li>• Ex. IIT Kanpur</li>
+                            <li>• Super Senior Consultant Physiotherapist</li>
+                          </ul>
+                        </div>
+
+                        <div className="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                          <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                            Specializations
+                          </h4>
+                          <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                            <li>• Specialist in Kochi Method, Japan</li>
+                            <li>• Chairperson of Osteopathic Summit Delhi</li>
+                            <li>• Neurological Physiotherapy</li>
+                            <li>• Musculoskeletal Physiotherapy</li>
+                            <li>• Pediatric Physiotherapy</li>
+                            <li>• Specialist in Manual Therapy included with costepathic & chiropractic</li>
+                            <li>• Vestibular Rehabilitation</li>
+                            <li>• Craniosacral Therapy</li>
+                          </ul>
+                        </div>
+                      </div>
+
+                      <div className="bg-gradient-to-r from-sky-50 to-blue-50 dark:from-slate-700 dark:to-slate-600 p-4 rounded-lg border border-sky-200 dark:border-slate-600">
+                        <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                          Awards & Recognition
+                        </h4>
+                        <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                          <li>🏆 Winner of Physiofiesta</li>
+                          <li>🏆 Clinical Excellence Award</li>
+                          <li>🏆 Academic Excellence Award</li>
+                          <li>🏆 Eminent Speaker Award</li>
+                        </ul>
+                      </div>
                     </div>
                   </div>
                 </div>
-                <div className="space-y-4">
-                  <div className="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg">
-                    <h3 className="font-bold text-slate-900 dark:text-white mb-2">
-                      Awards & Recognition
-                    </h3>
-                    <ul className="text-sm text-slate-600 dark:text-slate-300 space-y-1">
-                      <li>• Winner of Physiofiesta</li>
-                      <li>• Clinical Excellence Award</li>
-                      <li>• Academic Excellence Award</li>
-                      <li>• Eminent Speaker Award</li>
-                    </ul>
-                  </div>
-                  <div className="grid grid-cols-2 gap-4">
-                    <Image
-                      alt="Physiotherapy session"
-                      className="w-full h-32 object-cover rounded-lg"
-                      src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                      width={300}
-                      height={128}
-                    />
-                    <Image
-                      alt="Physiotherapy equipment"
-                      className="w-full h-32 object-cover rounded-lg"
-                      src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                      width={300}
-                      height={128}
-                    />
+              </div>
+              
+              {/* Dr. Rashika Malviya */}
+              <div className="mb-12">
+                <div className="bg-white dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-200 dark:border-slate-700">
+                  <div className="grid md:grid-cols-3 gap-6 p-6 md:p-8">
+                    {/* Profile Image Column */}
+                    <div className="md:col-span-1 flex flex-col items-center">
+                      <div className="relative w-full aspect-[3/4] max-w-xs mb-4">
+                        <Image
+                          alt="Dr. Rashika Malviya - Senior Consultant Physiotherapist"
+                          className="w-full h-full object-cover rounded-lg shadow-md"
+                          src="/assets/Rasika.jpeg"
+                          width={400}
+                          height={500}
+                          priority
+                        />
+                      </div>
+                      <div className="text-center">
+                        <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-1">
+                          Dr. Rashika Malviya
+                        </h3>
+                        <p className="text-base font-semibold text-sky-600 mb-1">
+                          B.P.T., M.P.T. (Orthopaedics)
+                        </p>
+                        <p className="text-sm text-slate-600 dark:text-slate-400">
+                          Senior Consultant Physiotherapist
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Profile Details Column */}
+                    <div className="md:col-span-2 space-y-4">
+                      <p className="text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Dr. Rashika Malviya is an experienced and dedicated physiotherapist specializing in orthopaedics, 
+                        with over 10 years of clinical expertise. She holds a Bachelor&apos;s and Master&apos;s degree in Physiotherapy, 
+                        with her postgraduate specialization in Orthopaedics.
+                      </p>
+
+                      <div className="grid sm:grid-cols-2 gap-4">
+                        <div className="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                          <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                            Professional Experience
+                          </h4>
+                          <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                            <li>• Ex-Consultant, Healthy Future Neuro Rehab Clinic, Ahmedabad</li>
+                            <li>• Former HOD, Globus Joint Replacement Hospital</li>
+                            <li>• Ex-Consultant, Leelamani Multispecialty Hospital</li>
+                            <li>• Ex-Consultant, KMC Multispecialty Hospital</li>
+                            <li>• Internship at V.S. Government Hospital</li>
+                          </ul>
+                        </div>
+
+                        <div className="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                          <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                            Specializations
+                          </h4>
+                          <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                            <li>• Orthopaedic Physiotherapy</li>
+                            <li>• Musculoskeletal Rehabilitation</li>
+                            <li>• Joint Replacement Rehabilitation</li>
+                            <li>• Sports Injury Management</li>
+                          </ul>
+                        </div>
+                      </div>
+
+                      <div className="grid sm:grid-cols-2 gap-4">
+                        <div className="bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-slate-700 dark:to-slate-600 p-4 rounded-lg border border-emerald-200 dark:border-slate-600">
+                          <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                            Certifications
+                          </h4>
+                          <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                            <li>✓ Cupping Therapy</li>
+                            <li>✓ Manipulation Techniques</li>
+                          </ul>
+                        </div>
+
+                        <div className="bg-gradient-to-r from-amber-50 to-orange-50 dark:from-slate-700 dark:to-slate-600 p-4 rounded-lg border border-amber-200 dark:border-slate-600">
+                          <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm">
+                            Awards & Recognition
+                          </h4>
+                          <ul className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
+                            <li>🏆 First Prize at Health Panorama</li>
+                          </ul>
+                        </div>
+                      </div>
+
+                      <div className="bg-gradient-to-r from-rose-50 to-pink-50 dark:from-slate-700 dark:to-slate-600 p-4 rounded-lg border border-rose-200 dark:border-slate-600">
+                        <p className="text-xs text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                          💙 Known for her compassionate care and evidence-based approach, Dr. Malviya continues to contribute 
+                          significantly to patient recovery, rehabilitation, and long-term musculoskeletal health.
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -463,13 +647,6 @@ export default function Home() {
                     className="bg-[#f6f7f8] dark:bg-[#101c22] p-6 rounded-lg border border-slate-200 dark:border-slate-800"
                   >
                     <div className="flex items-center mb-4">
-                      <Image
-                        alt={testimonial.name}
-                        className="w-12 h-12 rounded-full object-cover mr-4"
-                        src={testimonial.image}
-                        width={48}
-                        height={48}
-                      />
                       <div>
                         <p className="font-bold text-slate-900 dark:text-white">
                           {testimonial.name}
@@ -510,6 +687,18 @@ export default function Home() {
                       Consultation Options
                     </h3>
                     <div className="space-y-4">
+                    <div className="bg-white dark:bg-slate-800 p-4 rounded-lg border border-slate-200 dark:border-slate-700">
+                        <h4 className="font-bold text-slate-900 dark:text-white">
+                          Online Consultation
+                        </h4>
+                        <p className="text-sm text-slate-600 dark:text-slate-300 mb-2">
+                          Remote consultation and guidance for ongoing
+                          treatment.
+                        </p>
+                        <p className="text-lg font-bold text-sky-600">
+                          ₹100 per session
+                        </p>
+                      </div>
                       <div className="bg-white dark:bg-slate-800 p-4 rounded-lg border border-slate-200 dark:border-slate-700">
                         <h4 className="font-bold text-slate-900 dark:text-white">
                           In-Person Consultation
@@ -517,18 +706,6 @@ export default function Home() {
                         <p className="text-sm text-slate-600 dark:text-slate-300 mb-2">
                           Visit our clinic in Kanpur for comprehensive
                           assessment and treatment.
-                        </p>
-                        <p className="text-lg font-bold text-sky-600">
-                          ₹500 per session
-                        </p>
-                      </div>
-                      <div className="bg-white dark:bg-slate-800 p-4 rounded-lg border border-slate-200 dark:border-slate-700">
-                        <h4 className="font-bold text-slate-900 dark:text-white">
-                          Online Consultation
-                        </h4>
-                        <p className="text-sm text-slate-600 dark:text-slate-300 mb-2">
-                          Remote consultation and guidance for ongoing
-                          treatment.
                         </p>
                         <p className="text-lg font-bold text-sky-600">
                           ₹300 per session
@@ -542,7 +719,7 @@ export default function Home() {
                           Physiotherapy services at your home in Kanpur.
                         </p>
                         <p className="text-lg font-bold text-sky-600">
-                          ₹800 per visit
+                          ₹600 per visit
                         </p>
                       </div>
                     </div>
@@ -583,22 +760,7 @@ export default function Home() {
                           />
                         </div>
                       </div>
-                      <div>
-                        <label
-                          htmlFor="email"
-                          className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
-                        >
-                          Email Address *
-                        </label>
-                        <input
-                          id="email"
-                          name="email"
-                          placeholder="Your Email Address"
-                          type="email"
-                          required
-                          className="w-full rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 p-3 focus:outline-none focus:ring-2 focus:ring-sky-600"
-                        />
-                      </div>
+                      
                       <div>
                         <label
                           htmlFor="consultation_type"
@@ -613,14 +775,14 @@ export default function Home() {
                           className="w-full rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white p-3 focus:outline-none focus:ring-2 focus:ring-sky-600"
                         >
                           <option value="">Select consultation type</option>
-                          <option value="in-person">
-                            In-Person Consultation (₹500)
-                          </option>
                           <option value="online">
-                            Online Consultation (₹300)
+                            Online Consultation (₹100)
+                          </option> 
+                          <option value="in-person">
+                            In-Person Consultation (₹300)
                           </option>
                           <option value="home-visit">
-                            Home Visit Service (₹800)
+                            Home Visit Service (₹600)
                           </option>
                         </select>
                       </div>
@@ -629,14 +791,13 @@ export default function Home() {
                           htmlFor="condition"
                           className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
                         >
-                          Condition/Issue *
+                          Condition/Issue (Optional)
                         </label>
                         <textarea
                           id="condition"
                           name="condition"
                           placeholder="Please describe your condition or the issue you're facing..."
                           rows={4}
-                          required
                           className="w-full rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 p-3 focus:outline-none focus:ring-2 focus:ring-sky-600"
                         />
                       </div>
@@ -698,8 +859,7 @@ export default function Home() {
               </div>
             </div>
             <p className="text-sm mt-4">
-              © {new Date().getFullYear()} Dr. Manjit Kumar - Flexcare Physio
-              Service. All Rights Reserved.
+              © {new Date().getFullYear()} FlexCare Physio Service - Dr. Manjit Kumar & Dr. Rashika Malviya. All Rights Reserved.
             </p>
           </div>
         </div>

@@ -20,13 +20,13 @@ function PaymentContent() {
   const getPrice = (type: string) => {
     switch (type) {
       case "in-person":
-        return 500;
-      case "online":
         return 300;
+      case "online":
+        return 100;
       case "home-visit":
-        return 800;
+        return 600;
       default:
-        return 500;
+        return 300;
     }
   };
 
